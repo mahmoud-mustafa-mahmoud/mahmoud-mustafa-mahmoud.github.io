@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahmoud Mustafa portfolio</title>
+<meta name="claude:search" content="A personal profile website laid out like a professional social profile: a cover banner, a round profile photo, name, headline and location, a row of contact icons, then cards for about, training with certificates, Credly badges, a graduation project with team photos, skills, hands-on labs and education. For an Information Technology and Cybersecurity student focused on networking and network security, with an English and Arabic switch. Deep navy design with light blue and pink accents, like a resume or LinkedIn-style profile page.">
+<meta name="description" content="Mahmoud Mustafa Mahmoud: Information Technology and Cybersecurity, Faculty of Engineering Technology, Elsewedy University of Technology. Networking and network security.">
+<meta property="og:title" content="Mahmoud Mustafa Mahmoud | Information Technology & Cybersecurity">
+<meta property="og:description" content="Networking and network security: training, certificates, Credly badges, graduation project, skills and hands-on labs.">
+<meta property="og:image" content="mahmoud-round.jpg">
+<link rel="icon" href="mahmoud-square.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;700&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- VISITOR STATS (GoatCounter): after you create your free GoatCounter account,
+     delete the two comment lines around the script below and put your own code
+     in place of YOURCODE. It only works on your own host (GitHub Pages / Netlify). -->
+<!--
+<script data-goatcounter="https://YOURCODE.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+-->
+
+<style>
+:root{color-scheme:dark;--bg:#061627;--card:#0b2440;--card2:#0e2c4b;--line:#1c4269;--ink:#ffffff;--soft:#bdd0e4;--sky:#8fd3ff;--pink:#ff5c8a;--sea:#0a2540}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+html[lang=ar] body{font-family:"Cairo","Hanken Grotesk",system-ui,sans-serif;line-height:1.85}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--sky)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+h1,h2,h3{margin:0;line-height:1.15}
+h2{font-size:clamp(24px,2.6vw,30px);font-weight:500}
+h3{font-size:18px;font-weight:700;line-height:1.35}
+p{margin:0 0 14px}
+html[dir=rtl] .ltr{direction:ltr;unicode-bidi:embed}
+.page{max-width:1040px;margin:0 auto;padding:24px max(16px,env(safe-area-inset-left,0px)) 64px;display:grid;gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px)}
+.inner{background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:20px}
+.head{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+.head svg{width:26px;height:26px;stroke:var(--sky);fill:none;stroke-width:1.6;flex:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:15px;color:var(--soft);background:var(--bg)}
+.small{font-size:14px;color:var(--soft)}
+.sub{font-size:18px;font-weight:500;margin:30px 0 14px;color:var(--ink)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:rgba(6,22,39,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .in{max-width:1040px;margin:auto;display:flex;align-items:center;gap:14px;min-height:60px;padding-inline:16px}
+nav .me{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;color:var(--ink);white-space:nowrap}
+nav .me img{width:34px;height:34px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+nav .links{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+nav .links::-webkit-scrollbar{display:none}
+nav .links a{flex:none;color:var(--soft);text-decoration:none;padding:10px;font-size:15px;border-radius:8px}
+nav .links a:hover{color:var(--ink);background:var(--card)}
+#lang{flex:none;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--sky);background:transparent;color:var(--sky);font-family:inherit;font-weight:600;font-size:15px;cursor:pointer}
+#lang:hover{background:var(--sky);color:var(--bg)}
+@media(max-width:700px){nav .me span{display:none}nav .in{gap:6px}nav .links a{padding:10px 7px;font-size:14px}}
+
+/* profile header */
+.profile{padding:0;overflow:hidden}
+.cover{position:relative;height:clamp(150px,22vw,230px);background:radial-gradient(120% 140% at 85% 0%,#1d5486 0%,#0f355a 38%,#081d33 100%)}
+.cover svg{position:absolute;inset:0;width:100%;height:100%}
+.cover .tag{position:absolute;inset-inline-end:24px;bottom:18px;color:rgba(255,255,255,.75);font-size:14px;letter-spacing:.02em}
+.pbody{position:relative;padding:0 clamp(20px,3vw,36px) clamp(22px,3vw,32px)}
+.avatar{width:clamp(136px,17vw,176px);aspect-ratio:1;border-radius:50%;object-fit:cover;border:5px solid var(--card);box-shadow:0 0 0 2px var(--sky),0 18px 40px rgba(0,0,0,.45);margin-top:calc(clamp(136px,17vw,176px) / -2);background:var(--sea)}
+.ptop{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.pname{margin-top:14px}
+.pname h1{font-size:clamp(28px,3.6vw,40px);font-weight:700;letter-spacing:-.01em}
+.headline{font-size:clamp(17px,1.8vw,20px);color:var(--ink);margin-top:6px}
+.headline b{color:var(--sky);font-weight:500}
+.where{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;color:var(--soft);font-size:15px}
+.where span{display:inline-flex;align-items:center;gap:6px}
+.where svg{width:16px;height:16px;stroke:var(--sky);fill:none;stroke-width:1.8;flex:none}
+.path{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:7px;font-size:15px;color:var(--soft)}
+.path li{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.path .l2{padding-inline-start:14px}.path .l3{padding-inline-start:30px}
+.path svg{width:16px;height:16px;stroke:var(--sky);fill:none;stroke-width:1.8;flex:none}
+[dir=rtl] .path .arw{transform:scaleX(-1)}
+.path .k{font-size:12px;font-weight:700;color:var(--sky);border:1px solid var(--line);background:var(--card2);border-radius:999px;padding:1px 9px;line-height:1.6}
+.path .v{color:var(--ink);font-weight:600}
+.social{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.social a{position:relative;display:inline-grid;place-items:center;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card2);color:var(--sky);transition:background .2s,color .2s,border-color .2s}
+.social a:hover{background:var(--sky);color:var(--bg);border-color:var(--sky)}
+.social svg{width:20px;height:20px;fill:currentColor}
+.social [data-tip]:hover::after,.social [data-tip]:focus-visible::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);white-space:nowrap;background:#fff;color:var(--bg);font:600 13px/1 "Hanken Grotesk",sans-serif;padding:7px 10px;border-radius:6px;pointer-events:none;z-index:2}
+.uni{display:flex;align-items:center;gap:12px;margin-top:16px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card2);max-width:380px}
+.uni .mk{flex:none;width:44px;height:44px;border-radius:10px;background:#fff;object-fit:contain;padding:3px;box-sizing:border-box}
+.uni b{display:block;font-size:15px;line-height:1.3}
+.uni small{color:var(--soft);font-size:13.5px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#fff;color:var(--bg);font-weight:700;padding:10px 18px;border-radius:24px;opacity:0;transition:opacity .25s;pointer-events:none;z-index:9}
+#toast.on{opacity:1}
+@media(max-width:700px){
+  .pbody{text-align:center}.avatar{margin-inline:auto}.ptop{justify-content:center}
+  .where,.social{justify-content:center}.path{justify-items:center}.path li{justify-content:center}.path .l2,.path .l3{padding-inline-start:0}.uni{margin-inline:auto;text-align:start}
+  .cover .tag{display:none}
+}
+@media(prefers-reduced-motion:reduce){.social a,#toast{transition:none}}
+
+/* about */
+.about p.big{font-size:clamp(18px,1.9vw,21px);line-height:1.6;color:var(--ink)}
+.about p{color:var(--soft)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:22px 0 0;padding:0}
+.facts div{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.facts dt{font-size:13.5px;color:var(--soft)}
+.facts dd{margin:2px 0 0;font-weight:600;font-size:15.5px;line-height:1.4}
+
+/* training */
+.tr{display:grid;gap:16px}
+.tcard{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,270px);gap:24px;align-items:center}
+.tcard .when{color:var(--pink);font-weight:700;font-size:14.5px}
+.tcard h3{font-size:20px;margin:4px 0 2px}
+.tcard .org{color:var(--sky);margin-bottom:12px;font-size:15.5px}
+.tcard ul{margin:0 0 14px;padding-inline-start:20px;color:var(--soft)}
+.tcard li{margin-bottom:4px}
+.meta{display:flex;flex-wrap:wrap;gap:8px}
+.meta span{background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:14px;color:var(--soft)}
+.meta span.hi{background:var(--pink);border-color:var(--pink);color:#fff}
+.certbtn{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;cursor:zoom-in;font:inherit}
+.certbtn img{width:100%;aspect-ratio:1.414;object-fit:contain;padding:5px}
+.certbtn span{display:block;background:var(--bg);color:var(--sky);font-size:14px;font-weight:600;padding:9px}
+@media(max-width:760px){.tcard{grid-template-columns:minmax(0,1fr)}}
+.bg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:12px}
+.badge{display:flex;gap:14px;align-items:center;padding:14px}
+.emb{flex:none;width:50px;height:56px;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);display:grid;place-items:center;font:700 12.5px/1.05 "Hanken Grotesk",sans-serif;text-align:center;color:#fff}
+.emb.cisco{background:linear-gradient(160deg,#1ba0d7,#0b5c8a)}
+.emb.aws{background:linear-gradient(160deg,#37475a,#18222e);box-shadow:inset 0 -6px 0 #ff9a1f}
+.badge b{display:block;font-size:15px;line-height:1.3}
+.badge small{display:block;color:var(--soft);font-size:13px;margin-top:3px}
+.credly{display:inline-flex;align-items:center;gap:8px;margin-top:16px;min-height:44px;color:var(--sky);font-weight:600;text-decoration:none}
+.credly:hover{text-decoration:underline}
+
+/* project */
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.proj .lead{color:var(--soft)}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:20px}
+.gbtn{display:block;padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg);cursor:zoom-in}
+.gbtn img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.gbtn:hover img{transform:scale(1.04)}
+.gbtn.main{grid-column:1/-1;aspect-ratio:16/9}
+.gbtn.sm{aspect-ratio:1}
+@media(prefers-reduced-motion:reduce){.gbtn img{transition:none}}
+@media(max-width:820px){.proj{grid-template-columns:minmax(0,1fr)}}
+
+dialog#lb{border:0;padding:0;margin:auto;background:transparent;max-width:min(96vw,1400px);width:96vw;max-height:94vh}
+dialog#lb::backdrop{background:rgba(3,12,22,.92)}
+dialog#lb img{width:100%;height:auto;max-height:84vh;object-fit:contain;border-radius:10px;background:#0b1a2b}
+dialog#lb .lbbar{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#fff;margin-bottom:10px}
+#lbx{min-height:44px;border-radius:22px;border:1px solid #fff;background:transparent;color:#fff;font-family:inherit;font-weight:600;font-size:15px;cursor:pointer;padding:0 16px}
+
+/* skills, labs, education */
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px}
+.sk svg,.lab svg{width:26px;height:26px;stroke:var(--sky);fill:none;stroke-width:1.6;margin-bottom:10px}
+.sk h3{margin-bottom:12px}
+.lg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.lab .k{display:block;color:var(--pink);font-weight:700;font-size:14px;margin-bottom:6px}
+.lab h3{margin-bottom:6px}
+.lab p{color:var(--soft);margin:0}
+.eg{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:14px}
+.edu-t{font-size:20px;font-weight:500;margin-bottom:6px}
+.status{display:inline-block;background:var(--pink);color:#fff;border-radius:999px;padding:1px 12px;font-size:14px;font-weight:700;margin-bottom:14px}
+.eg .facts{margin:0 0 18px}
+.lrow{margin-bottom:14px}
+.lrow>div:first-child{display:flex;justify-content:space-between;gap:12px}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--sky)}
+@media(max-width:820px){.eg{grid-template-columns:minmax(0,1fr)}}
+
+footer{border-top:1px solid var(--line);padding:32px 16px;text-align:center}
+footer .social{justify-content:center;margin:0 0 14px}
+footer p{margin:0;color:var(--soft);font-size:14px}
+@media(max-width:480px){body{font-size:16px}.badge{padding:12px}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="in">
+    <a class="me" href="#top"><img src="mahmoud-round.jpg" alt="" width="34" height="34"><span>Mahmoud Mustafa</span></a>
+    <div class="links">
+      <a href="#about" data-ar="نبذة">About</a>
+      <a href="#training" data-ar="التدريب">Training</a>
+      <a href="#project" data-ar="مشروع التخرج">Project</a>
+      <a href="#skills" data-ar="المهارات">Skills</a>
+      <a href="#labs" data-ar="الخبرة العملية">Labs</a>
+      <a href="#education" data-ar="التعليم">Education</a>
+    </div>
+    <button id="lang" type="button" aria-label="Switch language">العربية</button>
+  </div>
+</nav>
+
+<main class="page">
+
+<section class="card profile" id="top">
+  <div class="cover" aria-hidden="true">
+    <svg viewBox="0 0 1040 230" preserveAspectRatio="xMidYMid slice">
+      <g stroke="#8fd3ff" stroke-opacity=".28" stroke-width="1.2">
+        <line x1="40" y1="60" x2="210" y2="120"/><line x1="210" y1="120" x2="380" y2="50"/><line x1="210" y1="120" x2="300" y2="200"/>
+        <line x1="380" y1="50" x2="560" y2="110"/><line x1="560" y1="110" x2="700" y2="40"/><line x1="560" y1="110" x2="640" y2="210"/>
+        <line x1="700" y1="40" x2="860" y2="120"/><line x1="860" y1="120" x2="1000" y2="60"/><line x1="860" y1="120" x2="940" y2="210"/>
+        <line x1="300" y1="200" x2="640" y2="210"/>
+      </g>
+      <g fill="#8fd3ff" fill-opacity=".55">
+        <circle cx="40" cy="60" r="3"/><circle cx="210" cy="120" r="5"/><circle cx="380" cy="50" r="4"/><circle cx="300" cy="200" r="3"/>
+        <circle cx="560" cy="110" r="6"/><circle cx="700" cy="40" r="4"/><circle cx="640" cy="210" r="3"/><circle cx="860" cy="120" r="5"/>
+        <circle cx="1000" cy="60" r="3"/><circle cx="940" cy="210" r="3"/>
+      </g>
+      <g fill="#ff5c8a" fill-opacity=".8"><circle cx="560" cy="110" r="2.5"/><circle cx="860" cy="120" r="2"/></g>
+    </svg>
+    <div class="tag" data-ar="الشبكات · أمن الشبكات · إدارة التهديدات السيبرانية">Networking · Network Security · Cyber Threat Management</div>
+  </div>
+  <div class="pbody">
+    <img class="avatar" src="mahmoud-round.jpg" alt="Mahmoud Mustafa Mahmoud in a black suit and burgundy tie" width="600" height="600">
+    <div class="ptop">
+      <div class="pname">
+        <h1 data-ar="محمود مصطفى محمود">Mahmoud Mustafa Mahmoud</h1>
+        <div class="headline" data-ar="طالب تكنولوجيا المعلومات والأمن السيبراني | الشبكات وأمن الشبكات">Information Technology & Cybersecurity Student | Networking & Network Security</div>
+        <div class="where">
+          <span><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-ar="القاهرة، مصر">Cairo, Egypt</span></span>
+        </div>
+        <ul class="path">
+          <li><svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/></svg><span class="k" data-ar="الكلية">Faculty</span><span class="v" data-ar="كلية تكنولوجيا الهندسة">Faculty of Engineering Technology</span></li>
+          <li class="l2"><svg class="arw" viewBox="0 0 24 24"><path d="M6 4v9a3 3 0 0 0 3 3h10"/><path d="M15 12l4 4-4 4"/></svg><span class="k" data-ar="المجال">Field</span><span class="v" data-ar="تكنولوجيا علوم الحاسب">Computer Science Technology</span></li>
+          <li class="l3"><svg class="arw" viewBox="0 0 24 24"><path d="M6 4v9a3 3 0 0 0 3 3h10"/><path d="M15 12l4 4-4 4"/></svg><span class="k" data-ar="البرنامج">Program</span><span class="v" data-ar="تكنولوجيا المعلومات والأمن السيبراني">Information Technology &amp; Cybersecurity</span></li>
+        </ul>
+        <div class="social" data-social></div>
+      </div>
+      <div class="uni">
+        <img class="mk" src="sut-logo.png" alt="Elsewedy University of Technology logo" width="40" height="40">
+        <div><b data-ar="جامعة السويدي للتكنولوجيا">Elsewedy University of Technology</b><small data-ar="تكنولوجيا المعلومات والأمن السيبراني">Information Technology & Cybersecurity</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="card about" id="about">
+  <div class="head"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><h2 data-ar="نبذة عني">About</h2></div>
+  <p class="big" data-ar="أنا محمود مصطفى محمود، طالب تكنولوجيا المعلومات والأمن السيبراني بكلية تكنولوجيا الهندسة في جامعة السويدي للتكنولوجيا، ومتخصص في الشبكات وأمن الشبكات.">I'm Mahmoud Mustafa Mahmoud, an Information Technology and Cybersecurity student at the Faculty of Engineering Technology, Elsewedy University of Technology, specialising in networking and network security.</p>
+  <p data-ar="أركّز على الطريقة التي تُبنى بها الشبكات وكيف تُخترق وكيف تُحمى: من تصميم الشبكة الآمنة وضبط أجهزة Cisco، إلى فهم أساليب الهجوم وبناء وسائل الدفاع، ثم الحفاظ على استقرار الخدمات التي تقوم عليها، مثل Active Directory وDNS وDHCP.">My focus is how networks are built, how they are attacked and how they are defended: from secure network design and Cisco configuration, to understanding attack techniques and building countermeasures, to keeping the services they rely on, such as Active Directory, DNS and DHCP, stable.</p>
+  <p data-ar="صقلت ذلك بتدريب الذكاء الاصطناعي للأمن السيبراني في معهد بحوث الإلكترونيات (ERI)، وتدريب أمن الشبكات في المعهد القومي للاتصالات (NTI) بالتعاون مع إيتيدا بدرجة 88.5%، وشارة Cyber Threat Management من Cisco، وست شارات من AWS Academy في الحوسبة السحابية والذكاء الاصطناعي. أتعامل مع البنية التحتية بعقلية عملية تضع الأمان أولًا.">I have sharpened this through Applied AI for Cybersecurity at the Electronics Research Institute (ERI), Network Security training at the National Telecommunication Institute (NTI) with ITIDA, completed with a score of 88.5%, Cisco's Cyber Threat Management badge, and six AWS Academy badges in cloud and AI. I approach infrastructure with a practical, security-first mindset.</p>
+  <dl class="facts">
+    <div><dt data-ar="البرنامج">Program</dt><dd data-ar="تكنولوجيا المعلومات والأمن السيبراني">Information Technology & Cybersecurity</dd></div>
+    <div><dt data-ar="مجالات الخبرة">Core expertise</dt><dd data-ar="البنية التحتية للشبكات · أمن الشبكات · إدارة التهديدات السيبرانية">Network Infrastructure · Network Security · Cyber Threat Management</dd></div>
+    <div><dt data-ar="الموقع">Location</dt><dd data-ar="القاهرة، مصر">Cairo, Egypt</dd></div>
+  </dl>
+</section>
+
+<section class="card" id="training">
+  <div class="head"><svg viewBox="0 0 24 24"><path d="M12 3l3 6 6.5 1-4.7 4.5 1.1 6.5L12 18l-5.9 3 1.1-6.5L2.5 10 9 9z"/></svg><h2 data-ar="التدريب والشهادات">Training & certificates</h2></div>
+  <div class="tr">
+      <article class="inner tcard">
+        <div>
+          <div class="when" data-ar="صيف 2026 · شهر واحد">Summer 2026 · one month</div>
+          <h3 data-ar="الذكاء الاصطناعي التطبيقي لمعالجة اللغة والأمن السيبراني">Applied AI for NLP & Cybersecurity</h3>
+          <div class="org" data-ar="معهد بحوث الإلكترونيات (ERI)، القاهرة · برنامج التدريب الصيفي 2026">Electronics Research Institute (ERI), Cairo · Summer Training Program 2026</div>
+          <ul>
+            <li data-ar="كيف تمثل نماذج معالجة اللغة الطبيعية اللغة البشرية وتعالجها، ومجالات تطبيقها في الأمن.">How NLP models represent and process human language, and where these techniques apply to security.</li>
+            <li data-ar="الذكاء الاصطناعي وتعلم الآلة في اكتشاف التهديدات والسلوك غير الطبيعي، مع تقرير نهائي تم تقييمه.">AI and machine learning for cyber threat detection and anomaly identification, with an assessed final report.</li>
+          </ul>
+          <div class="meta"><span class="hi" data-ar="شهادة إتمام">Certificate of completion</span></div>
+        </div>
+        <button class="certbtn" type="button" data-full="cert-eri.jpg" data-cap="Applied AI for NLP and Cybersecurity · ERI · 2026" data-capar="الذكاء الاصطناعي التطبيقي لمعالجة اللغة والأمن السيبراني · معهد بحوث الإلكترونيات · 2026">
+          <img src="cert-eri-thumb.jpg" alt="Certificate of completion in Applied AI for NLP and Cybersecurity from the Electronics Research Institute" loading="lazy" width="640" height="452">
+          <span data-ar="عرض الشهادة">View certificate</span>
+        </button>
+      </article>
+      <article class="inner tcard">
+        <div>
+          <div class="when" data-ar="31 أغسطس – 25 سبتمبر 2025">31 Aug – 25 Sep 2025</div>
+          <h3 data-ar="أمن الشبكات (تدريب صيفي)">Network Security, summer training</h3>
+          <div class="org" data-ar="المعهد القومي للاتصالات (NTI) بالتعاون مع إيتيدا (ITIDA)، القاهرة">National Telecommunication Institute (NTI) with ITIDA, Cairo</div>
+          <ul>
+            <li data-ar="تصميم الشبكات الآمنة، وأشهر أساليب الهجوم، ووسائل الحماية منها.">Secure network design, common attack vectors and defensive countermeasures.</li>
+            <li data-ar="تطبيق أساسيات TCP/IP وCisco في تمارين عملية للإعداد وحل الأعطال.">TCP/IP and Cisco fundamentals applied in practical configuration and troubleshooting exercises.</li>
+          </ul>
+          <div class="meta"><span data-ar="120 ساعة: 90 تقنية و30 مهارات شخصية">120 hours: 90 technical, 30 soft skills</span><span class="hi" data-ar="الدرجة 88.5%">Score 88.5%</span></div>
+        </div>
+        <button class="certbtn" type="button" data-full="cert-nti.jpg" data-cap="Network Security · NTI and ITIDA · 2025" data-capar="أمن الشبكات · المعهد القومي للاتصالات وإيتيدا · 2025">
+          <img src="cert-nti-thumb.jpg" alt="Certificate of training in Network Security from NTI and ITIDA" loading="lazy" width="640" height="494">
+          <span data-ar="عرض الشهادة">View certificate</span>
+        </button>
+      </article>
+    </div>
+
+    <h3 class="sub" data-ar="شارات Credly المعتمدة">Verified Credly badges</h3>
+    <div class="bg" id="badges"></div>
+    <a class="credly" href="https://www.credly.com/users/mahmoud-mustafa-mahmoud" target="_blank" rel="noopener"><span data-ar="التحقق من الشارات على Credly">Verify all badges on Credly</span> <span aria-hidden="true">↗</span></a>
+</section>
+
+<section class="card" id="project">
+  <div class="head"><svg viewBox="0 0 24 24"><path d="M3 7h18v12H3z"/><path d="M8 7V5h8v2"/><path d="M3 12h18"/></svg><h2 data-ar="مشروع التخرج">Graduation project</h2></div>
+  <div class="proj">
+    <div>
+      <div class="meta" style="margin-bottom:12px"><span class="hi" data-ar="مشروع التخرج 1">Graduation Project I</span><span>2025/2026</span></div>
+      <h3 style="font-size:22px;margin-bottom:4px">PetPulse</h3>
+      <div style="color:var(--sky);margin-bottom:14px" data-ar="منصة ذكية للرعاية الصحية للحيوانات الأليفة">Smart Pet Healthcare Platform</div>
+      <p class="lead" data-ar="مشروع تخرج جماعي بكلية تكنولوجيا الهندسة في جامعة السويدي للتكنولوجيا، تحت إشراف م. هند عادل. عملت ضمن فريق تكنولوجيا المعلومات والأمن، وشاركت في إعداد خطة عمل البنية التحتية وتأمين المنصة.">A team graduation project at the Faculty of Engineering Technology, Elsewedy University of Technology, supervised by Eng. Hend Adel. I worked in the IT and Security team and helped prepare the platform's IT and security work plan.</p>
+      <div class="chips"><span data-ar="فريق تكنولوجيا المعلومات والأمن">IT & Security team</span><span data-ar="البنية التحتية">Infrastructure</span><span data-ar="أمن المنصة">Platform security</span><span data-ar="عمل جماعي">Teamwork</span></div>
+    </div>
+    <div class="gal" style="margin-top:0">
+      <button class="gbtn main" type="button" data-full="team-lobby.jpg" data-cap="PetPulse team · Elsewedy University of Technology" data-capar="فريق PetPulse · جامعة السويدي للتكنولوجيا"><img src="team-lobby-thumb.jpg" alt="The PetPulse graduation project team at Elsewedy University of Technology" loading="lazy" width="720" height="405"></button>
+      <button class="gbtn sm" type="button" data-full="team-four.jpg" data-cap="With teammates after the project discussion" data-capar="مع زملائي بعد مناقشة المشروع"><img src="team-four-thumb.jpg" alt="Mahmoud with three teammates holding the graduation project book" loading="lazy" width="540" height="720"></button>
+      <button class="gbtn sm" type="button" data-full="team-outdoor.jpg" data-cap="The full PetPulse team" data-capar="فريق PetPulse كاملًا"><img src="team-outdoor-thumb.jpg" alt="The full PetPulse team outside the university building" loading="lazy" width="720" height="540"></button>
+      <button class="gbtn sm" type="button" data-full="team-lobby-2.jpg" data-cap="PetPulse team · project day" data-capar="فريق PetPulse · يوم المناقشة"><img src="team-lobby-2-thumb.jpg" alt="The PetPulse team in the university lobby" loading="lazy" width="720" height="405"></button>
+    </div>
+  </div>
+</section>
+
+<section class="card" id="skills">
+  <div class="head"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg><h2 data-ar="المهارات التقنية">Technical skills</h2></div>
+  <div class="sg" id="sg"></div>
+</section>
+
+<section class="card" id="labs">
+  <div class="head"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><h2 data-ar="الخبرة العملية">Hands-on labs</h2></div>
+  <div class="lg" id="labgrid"></div>
+</section>
+
+<section class="card" id="education">
+  <div class="head"><svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/></svg><h2 data-ar="التعليم">Education</h2></div>
+  <div class="eg">
+      <div class="inner">
+        <div class="edu-t" data-ar="الدراسة الجامعية">Undergraduate studies</div>
+        <div class="status" data-ar="قيد الدراسة">In progress</div>
+        <dl class="facts">
+          <div><dt data-ar="الجامعة">University</dt><dd data-ar="جامعة السويدي للتكنولوجيا">Elsewedy University of Technology</dd></div>
+          <div><dt data-ar="الكلية">Faculty</dt><dd data-ar="كلية تكنولوجيا الهندسة">Faculty of Engineering Technology</dd></div>
+          <div><dt data-ar="المجال">Field</dt><dd data-ar="تكنولوجيا علوم الحاسب">Computer Science Technology</dd></div>
+          <div><dt data-ar="البرنامج">Program</dt><dd data-ar="تكنولوجيا المعلومات والأمن السيبراني">Information Technology & Cybersecurity</dd></div>
+        </dl>
+        <h3 style="font-size:16px;margin-bottom:12px" data-ar="مواد ذات صلة">Relevant coursework</h3>
+        <div class="chips"><span data-ar="أمن الشبكات">Network Security</span><span data-ar="شبكات الحاسب">Computer Networks</span><span data-ar="نظم التشغيل">Operating Systems</span><span data-ar="المحاكاة الافتراضية والسحابة">Virtualisation & Cloud Fundamentals</span><span>Python</span></div>
+      </div>
+      <div class="inner">
+        <h3 style="margin-bottom:18px" data-ar="اللغات">Languages</h3>
+        <div class="lrow"><div><b data-ar="العربية">Arabic</b><span class="small" data-ar="اللغة الأم">Native</span></div><div class="bar"><i style="width:100%;background:var(--pink)"></i></div></div>
+        <div class="lrow"><div><b data-ar="الإنجليزية">English</b><span class="small" data-ar="متوسط">Intermediate</span></div><div class="bar"><i style="width:60%"></i></div></div>
+        <h3 style="margin:26px 0 12px" data-ar="المهارات الشخصية">Personal skills</h3>
+        <div class="chips"><span data-ar="حل المشكلات">Problem solving</span><span data-ar="الدقة والاهتمام بالتفاصيل">Attention to detail</span><span data-ar="التواصل">Communication</span><span data-ar="العمل الجماعي">Teamwork</span><span data-ar="إدارة الوقت">Time management</span><span data-ar="سرعة التعلم">Fast learning</span></div>
+      </div>
+    </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="social" data-social></div>
+  <p data-ar="محمود مصطفى محمود · تكنولوجيا المعلومات والأمن السيبراني · القاهرة، مصر">Mahmoud Mustafa Mahmoud · Information Technology & Cybersecurity · Cairo, Egypt</p>
+</footer>
+
+<dialog id="lb" aria-label="Image viewer">
+  <div class="lbbar"><span id="lbc"></span><button id="lbx" type="button" data-ar="إغلاق">Close</button></div>
+  <img id="lbi" alt="">
+</dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const S={
+  mail:'<svg viewBox="0 0 24 24"><path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7zm16 2.8-8 5-8-5V17h16z"/></svg>',
+  phone:'<svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>',
+  li:'<svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 4.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56z"/></svg>',
+  gh:'<svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>',
+  cr:'<svg viewBox="0 0 24 24"><path d="M12 2 3.5 6.5v6c0 4.7 3.6 8.6 8.5 9.5 4.9-.9 8.5-4.8 8.5-9.5v-6zm0 4.2 1.6 3.3 3.6.5-2.6 2.5.6 3.6-3.2-1.7-3.2 1.7.6-3.6L7.2 10l3.6-.5z"/></svg>',
+  net:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>',
+  sec:'<svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>',
+  dir:'<svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v4M12 11.5 5 16.5M12 11.5l7 5"/></svg>',
+  sys:'<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>',
+  cloud:'<svg viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.6-9A6 6 0 0 1 18 9.5a4.3 4.3 0 0 1-.5 8.5z"/></svg>',
+  vm:'<svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg>'
+};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ar=a=>a?` data-ar="${esc(a)}"`:'';
+
+/* contact: icons only, details revealed on click */
+const contacts=[
+  {i:'mail',tip:'Email',tipar:'البريد الإلكتروني',href:'mailto:mahmoudmustafa23010@gmail.com',copy:'mahmoudmustafa23010@gmail.com',msg:'Email address copied',msgar:'تم نسخ البريد الإلكتروني'},
+  {i:'phone',tip:'Phone',tipar:'الهاتف',href:'tel:+201098784760',copy:'+201098784760',msg:'Phone number copied',msgar:'تم نسخ رقم الهاتف'},
+  {i:'li',tip:'LinkedIn',href:'https://linkedin.com/in/mahmoud-mustafa-mahmoud-5738b0276'},
+  {i:'gh',tip:'GitHub',href:'https://github.com/mahmoud-mustafa-mahmoud'},
+  {i:'cr',tip:'Credly',href:'https://www.credly.com/users/mahmoud-mustafa-mahmoud'}
+];
+document.querySelectorAll('[data-social]').forEach(box=>{
+  box.innerHTML=contacts.map((c,n)=>`<a href="${esc(c.href)}" ${c.copy?`data-n="${n}"`:'target="_blank" rel="noopener"'} aria-label="${esc(c.tip)}" data-tip="${esc(c.tip)}" data-tipen="${esc(c.tip)}" data-tipar="${esc(c.tipar||c.tip)}">${S[c.i]}</a>`).join('');
+});
+const toast=document.getElementById('toast');let tt;
+function say(t){toast.textContent=t;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),2200)}
+document.querySelectorAll('[data-social] a[data-n]').forEach(a=>a.addEventListener('click',async()=>{
+  const c=contacts[a.dataset.n];
+  try{await navigator.clipboard.writeText(c.copy);say(root.lang==='ar'?c.msgar:c.msg)}catch(e){}
+}));
+
+/* Credly badges */
+const badges=[
+  {o:'cisco',e:'Cisco',t:'Cyber Threat Management',d:['Cisco · Nov 2025','Cisco · نوفمبر 2025']},
+  {o:'cisco',e:'Cisco',t:'Computer Hardware Basics',d:['Cisco · Dec 2026','Cisco · ديسمبر 2026']},
+  {o:'aws',e:'AWS',t:'AWS Academy Graduate: Cloud Foundations',d:['AWS Training and Certification · Dec 2026','AWS للتدريب والشهادات · ديسمبر 2026']},
+  {o:'aws',e:'AWS',t:'AWS Academy Graduate: Cloud Operations',d:['AWS Training and Certification · Dec 2026','AWS للتدريب والشهادات · ديسمبر 2026']},
+  {o:'aws',e:'AWS',t:'AWS Academy Graduate: Cloud Developing',d:['AWS Training and Certification · Dec 2026','AWS للتدريب والشهادات · ديسمبر 2026']},
+  {o:'aws',e:'AWS',t:'AWS Academy Graduate: Data Engineering',d:['AWS Training and Certification · Dec 2026','AWS للتدريب والشهادات · ديسمبر 2026']},
+  {o:'aws',e:'AWS',t:'AWS Academy Graduate: Generative AI Foundations',d:['AWS Training and Certification · Dec 2026','AWS للتدريب والشهادات · ديسمبر 2026']},
+  {o:'aws',e:'AWS',t:'AWS Academy Graduate: Machine Learning for NLP',d:['AWS Training and Certification · Dec 2026','AWS للتدريب والشهادات · ديسمبر 2026']}
+];
+document.getElementById('badges').innerHTML=badges.map(b=>`<div class="inner badge"><div class="emb ${b.o}" aria-hidden="true">${b.e}</div><div><b class="ltr">${esc(b.t)}</b><small${ar(b.d[1])}>${esc(b.d[0])}</small></div></div>`).join('');
+
+const skills=[
+  {i:'net',en:'Networking',ar:'الشبكات',items:[['TCP/IP Fundamentals','أساسيات TCP/IP'],['Cisco Networking','شبكات Cisco'],['Network Troubleshooting','حل أعطال الشبكات']]},
+  {i:'sec',en:'Security',ar:'الأمن',items:[['Network Security','أمن الشبكات'],['Cyber Threat Management','إدارة التهديدات السيبرانية'],['Secure Network Design','تصميم الشبكات الآمنة'],['Attack Vectors & Countermeasures','أساليب الهجوم ووسائل الحماية'],['AI for Threat Detection','الذكاء الاصطناعي لاكتشاف التهديدات']]},
+  {i:'dir',en:'Network services',ar:'خدمات الشبكة',items:[['Active Directory'],['DNS'],['DHCP'],['Group Policy']]},
+  {i:'sys',en:'Systems',ar:'الأنظمة',items:[['Windows Server Administration','إدارة Windows Server'],['Linux Administration','إدارة Linux'],['System Troubleshooting','حل أعطال الأنظمة']]},
+  {i:'cloud',en:'Cloud',ar:'الحوسبة السحابية',items:[['AWS Cloud Foundations','أساسيات AWS السحابية'],['AWS Cloud Operations','عمليات AWS السحابية']]},
+  {i:'vm',en:'Labs & tools',ar:'المعامل والأدوات',items:[['VMware'],['Docker'],['Python (basics)','Python (أساسيات)'],['Git']]}
+];
+document.getElementById('sg').innerHTML=skills.map(s=>`<div class="inner sk">${S[s.i]}<h3${ar(s.ar)}>${esc(s.en)}</h3><div class="chips">${s.items.map(x=>`<span${ar(x[1])}>${esc(x[0])}</span>`).join('')}</div></div>`).join('');
+
+const labs=[
+  {i:'net',k:'Cisco',t:['Network troubleshooting','حل أعطال الشبكات'],d:['Implemented Cisco networking concepts, isolating connectivity and routing faults.','تطبيق مفاهيم شبكات Cisco، وتحديد أعطال الاتصال والتوجيه وحلها.']},
+  {i:'vm',k:'VMware',t:['Virtualised network labs','معامل شبكات افتراضية'],d:['Designed multi-machine VMware topologies for testing and failure-scenario practice.','تصميم بيئات VMware متعددة الأجهزة للاختبار والتدريب على سيناريوهات الأعطال.']},
+  {i:'dir',k:'Windows Server',t:['Windows Server network services','خدمات الشبكة على Windows Server'],d:['Built domain environments with Active Directory, DNS, DHCP and group policy.','بناء بيئات دومين متكاملة باستخدام Active Directory وDNS وDHCP وGroup Policy.']},
+  {i:'sys',k:'Linux',t:['Linux administration','إدارة أنظمة Linux'],d:['Managed accounts, permissions, services and monitoring, and resolved configuration faults.','إدارة الحسابات والصلاحيات والخدمات والمراقبة، وحل أعطال الإعدادات.']},
+  {i:'cloud',k:'Docker',t:['Containerised deployment','النشر باستخدام الحاويات'],d:['Deployed and managed applications and services using Docker.','نشر التطبيقات والخدمات وإدارتها باستخدام Docker.']}
+];
+document.getElementById('labgrid').innerHTML=labs.map(l=>`<div class="inner lab">${S[l.i]}<span class="k">${esc(l.k)}</span><h3${ar(l.t[1])}>${esc(l.t[0])}</h3><p${ar(l.d[1])}>${esc(l.d[0])}</p></div>`).join('');
+
+/* language switch */
+const root=document.documentElement, btn=document.getElementById('lang');
+function setLang(l){
+  document.querySelectorAll('[data-ar]').forEach(el=>{
+    if(el.dataset.en===undefined) el.dataset.en=el.textContent;
+    el.textContent= l==='ar'? el.dataset.ar : el.dataset.en;
+  });
+  document.querySelectorAll('[data-tipen]').forEach(a=>{const t=l==='ar'?a.dataset.tipar:a.dataset.tipen;a.dataset.tip=t;a.setAttribute('aria-label',t)});
+  root.lang=l; root.dir= l==='ar'?'rtl':'ltr';
+  btn.textContent= l==='ar'?'English':'العربية';
+  try{localStorage.setItem('lang',l)}catch(e){}
+}
+btn.addEventListener('click',()=>setLang(root.lang==='ar'?'en':'ar'));
+let saved='en'; try{saved=localStorage.getItem('lang')||'en'}catch(e){}
+if(saved==='ar') setLang('ar');
+
+/* certificate viewer */
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc');
+document.querySelectorAll('[data-full]').forEach(c=>c.addEventListener('click',()=>{
+  lbi.src=c.dataset.full; lbi.alt=c.querySelector('img').alt;
+  lbc.textContent= root.lang==='ar'? c.dataset.capar : c.dataset.cap;
+  if(lb.showModal) lb.showModal(); else lb.setAttribute('open','');
+}));
+document.getElementById('lbx').addEventListener('click',()=>lb.close());
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+}
+</script>
+</body>
+</html>
